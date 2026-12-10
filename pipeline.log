@@ -6515,3 +6515,44 @@
 2026-12-09 08:14:00,593 - INFO - Querying Adzuna API for country='gb', page=2, keyword='Data Engineer'
 2026-12-09 08:14:01,184 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Engineer', page=2
 2026-12-09 08:14:02,909 - INFO - Pipeline executed successfully. Saved 400 JSON objects to data/raw/api_jobs_20261209_081402.json
+2026-12-10 11:46:51,758 - INFO - Querying Adzuna API for country='in', page=1, keyword='Developer'
+2026-12-10 11:46:52,438 - INFO - Fetched and processed 20 records for country='in', keyword='Developer', page=1
+2026-12-10 11:46:53,991 - INFO - Querying Adzuna API for country='in', page=2, keyword='Developer'
+2026-12-10 11:46:54,665 - INFO - Fetched and processed 20 records for country='in', keyword='Developer', page=2
+2026-12-10 11:46:56,131 - INFO - Querying Adzuna API for country='in', page=1, keyword='Data Analyst'
+2026-12-10 11:46:56,500 - INFO - Fetched and processed 20 records for country='in', keyword='Data Analyst', page=1
+2026-12-10 11:46:57,828 - INFO - Querying Adzuna API for country='in', page=2, keyword='Data Analyst'
+2026-12-10 11:46:58,294 - INFO - Fetched and processed 20 records for country='in', keyword='Data Analyst', page=2
+2026-12-10 11:47:00,227 - INFO - Querying Adzuna API for country='in', page=1, keyword='Data Scientist'
+2026-12-10 11:47:00,706 - INFO - Fetched and processed 20 records for country='in', keyword='Data Scientist', page=1
+2026-12-10 11:47:01,985 - INFO - Querying Adzuna API for country='in', page=2, keyword='Data Scientist'
+2026-12-10 11:47:03,100 - INFO - Fetched and processed 20 records for country='in', keyword='Data Scientist', page=2
+2026-12-10 11:47:04,883 - INFO - Querying Adzuna API for country='in', page=1, keyword='Business Analyst'
+2026-12-10 11:47:05,451 - INFO - Fetched and processed 20 records for country='in', keyword='Business Analyst', page=1
+2026-12-10 11:47:07,002 - INFO - Querying Adzuna API for country='in', page=2, keyword='Business Analyst'
+2026-12-10 11:47:07,544 - INFO - Fetched and processed 20 records for country='in', keyword='Business Analyst', page=2
+2026-12-10 11:47:08,714 - INFO - Querying Adzuna API for country='in', page=1, keyword='Data Engineer'
+2026-12-10 11:47:09,773 - INFO - Fetched and processed 20 records for country='in', keyword='Data Engineer', page=1
+2026-12-10 11:47:11,515 - INFO - Querying Adzuna API for country='in', page=2, keyword='Data Engineer'
+2026-12-10 11:47:12,500 - INFO - Fetched and processed 20 records for country='in', keyword='Data Engineer', page=2
+2026-12-10 11:47:13,565 - INFO - Querying Adzuna API for country='gb', page=1, keyword='Developer'
+2026-12-10 11:47:14,455 - INFO - Fetched and processed 20 records for country='gb', keyword='Developer', page=1
+2026-12-10 11:47:15,688 - INFO - Querying Adzuna API for country='gb', page=2, keyword='Developer'
+2026-12-10 11:47:16,194 - INFO - Fetched and processed 20 records for country='gb', keyword='Developer', page=2
+2026-12-10 11:47:17,578 - INFO - Querying Adzuna API for country='gb', page=1, keyword='Data Analyst'
+2026-12-10 11:47:18,001 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Analyst', page=1
+2026-12-10 11:47:19,004 - INFO - Querying Adzuna API for country='gb', page=2, keyword='Data Analyst'
+2026-12-10 11:47:19,686 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Analyst', page=2
+2026-12-10 11:47:21,340 - INFO - Querying Adzuna API for country='gb', page=1, keyword='Data Scientist'
+2026-12-10 11:47:21,774 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Scientist', page=1
+2026-12-10 11:47:23,513 - INFO - Querying Adzuna API for country='gb', page=2, keyword='Data Scientist'
+2026-12-10 11:47:24,649 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Scientist', page=2
+2026-12-10 11:47:26,562 - INFO - Querying Adzuna API for country='gb', page=1, keyword='Business Analyst'
+2026-12-10 11:47:26,992 - INFO - Fetched and processed 20 records for country='gb', keyword='Business Analyst', page=1
+2026-12-10 11:47:28,746 - INFO - Querying Adzuna API for country='gb', page=2, keyword='Business Analyst'
+2026-12-10 11:47:29,105 - INFO - Fetched and processed 20 records for country='gb', keyword='Business Analyst', page=2
+2026-12-10 11:47:30,778 - INFO - Querying Adzuna API for country='gb', page=1, keyword='Data Engineer'
+2026-12-10 11:47:31,642 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Engineer', page=1
+2026-12-10 11:47:33,029 - INFO - Querying Adzuna API for country='gb', page=2, keyword='Data Engineer'
+2026-12-10 11:47:33,594 - INFO - Fetched and processed 20 records for country='gb', keyword='Data Engineer', page=2
+2026-12-10 11:47:35,095 - INFO - Pipeline executed successfully. Saved 400 JSON objects to data/raw/api_jobs_20261210_114735.json
